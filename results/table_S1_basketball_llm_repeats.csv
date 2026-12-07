@@ -1,0 +1,25 @@
+run,scenario,arm,cv_macro_f1,test_macro_f1,failure,executed_features,run_estimated_cost_usd
+run_1,clean,deterministic,0.5868565647940093,0.580577314534551,,"[""LOC_X"", ""LOC_Y"", ""SHOT_DISTANCE"", ""final_named_pre_event_angle"", ""QUARTER_RAW"", ""SHOT_TYPE""]",0.04326645
+run_1,clean,llm_round_1,0.5754451844112394,0.5988197954205466,,"[""LOC_X"", ""LOC_Y"", ""SHOT_DISTANCE"", ""final_named_pre_event_angle"", ""QUARTER_RAW"", ""SHOT_TYPE""]",0.04326645
+run_1,clean,llm_round_2,0.5797194981249474,0.6017705095283146,,"[""LOC_X"", ""LOC_Y"", ""SHOT_DISTANCE"", ""final_named_pre_event_angle"", ""QUARTER_RAW"", ""SHOT_TYPE""]",0.04326645
+run_1,clean,iterative_selected,0.5797194981249474,0.6017705095283146,,"[""LOC_X"", ""LOC_Y"", ""SHOT_DISTANCE"", ""final_named_pre_event_angle"", ""QUARTER_RAW"", ""SHOT_TYPE""]",0.04326645
+run_1,combined,deterministic,0.5868565647940093,0.580577314534551,,"[""LOC_X"", ""LOC_Y"", ""SHOT_DISTANCE"", ""final_named_pre_event_angle"", ""QUARTER_RAW"", ""SHOT_TYPE""]",0.04326645
+run_1,combined,llm_round_1,0.5806511571980715,0.5980415928997778,,"[""LOC_X"", ""LOC_Y"", ""SHOT_DISTANCE"", ""final_named_pre_event_angle"", ""QUARTER_RAW"", ""SHOT_TYPE""]",0.04326645
+run_1,combined,llm_round_2,0.5625041967039233,0.5986148425661668,,"[""LOC_X"", ""LOC_Y"", ""SHOT_DISTANCE"", ""final_named_pre_event_angle"", ""QUARTER_RAW"", ""SHOT_TYPE""]",0.04326645
+run_1,combined,iterative_selected,0.5806511571980715,0.5980415928997778,,"[""LOC_X"", ""LOC_Y"", ""SHOT_DISTANCE"", ""final_named_pre_event_angle"", ""QUARTER_RAW"", ""SHOT_TYPE""]",0.04326645
+run_2,clean,deterministic,0.5868565647940093,0.580577314534551,,"[""LOC_X"", ""LOC_Y"", ""SHOT_DISTANCE"", ""final_named_pre_event_angle"", ""QUARTER_RAW"", ""SHOT_TYPE""]",0.0323028
+run_2,clean,llm_round_1,0.5754451844112394,0.5988197954205466,,"[""LOC_X"", ""LOC_Y"", ""SHOT_DISTANCE"", ""final_named_pre_event_angle"", ""QUARTER_RAW"", ""SHOT_TYPE""]",0.0323028
+run_2,clean,llm_round_2,0.5792992054417042,0.5979941291585127,,"[""LOC_X"", ""LOC_Y"", ""SHOT_DISTANCE"", ""final_named_pre_event_angle"", ""QUARTER_RAW"", ""SHOT_TYPE""]",0.0323028
+run_2,clean,iterative_selected,0.5792992054417042,0.5979941291585127,,"[""LOC_X"", ""LOC_Y"", ""SHOT_DISTANCE"", ""final_named_pre_event_angle"", ""QUARTER_RAW"", ""SHOT_TYPE""]",0.0323028
+run_2,combined,deterministic,0.5868565647940093,0.580577314534551,,"[""LOC_X"", ""LOC_Y"", ""SHOT_DISTANCE"", ""final_named_pre_event_angle"", ""QUARTER_RAW"", ""SHOT_TYPE""]",0.0323028
+run_2,combined,llm_round_1,0.5754451844112394,0.5988197954205466,,"[""LOC_X"", ""LOC_Y"", ""SHOT_DISTANCE"", ""final_named_pre_event_angle"", ""QUARTER_RAW"", ""SHOT_TYPE""]",0.0323028
+run_2,combined,llm_round_2,0.5805526332648949,0.6026295932996303,,"[""LOC_X"", ""LOC_Y"", ""SHOT_DISTANCE"", ""final_named_pre_event_angle"", ""QUARTER_RAW"", ""SHOT_TYPE""]",0.0323028
+run_2,combined,iterative_selected,0.5805526332648949,0.6026295932996303,,"[""LOC_X"", ""LOC_Y"", ""SHOT_DISTANCE"", ""final_named_pre_event_angle"", ""QUARTER_RAW"", ""SHOT_TYPE""]",0.0323028
+run_3,clean,deterministic,0.5868565647940093,0.580577314534551,,"[""LOC_X"", ""LOC_Y"", ""SHOT_DISTANCE"", ""final_named_pre_event_angle"", ""QUARTER_RAW"", ""SHOT_TYPE""]",0.0324228
+run_3,clean,llm_round_1,0.5754451844112394,0.5988197954205466,,"[""LOC_X"", ""LOC_Y"", ""SHOT_DISTANCE"", ""final_named_pre_event_angle"", ""QUARTER_RAW"", ""SHOT_TYPE""]",0.0324228
+run_3,clean,llm_round_2,0.5792992054417042,0.5979941291585127,,"[""LOC_X"", ""LOC_Y"", ""SHOT_DISTANCE"", ""final_named_pre_event_angle"", ""QUARTER_RAW"", ""SHOT_TYPE""]",0.0324228
+run_3,clean,iterative_selected,0.5792992054417042,0.5979941291585127,,"[""LOC_X"", ""LOC_Y"", ""SHOT_DISTANCE"", ""final_named_pre_event_angle"", ""QUARTER_RAW"", ""SHOT_TYPE""]",0.0324228
+run_3,combined,deterministic,0.5868565647940093,0.580577314534551,,"[""LOC_X"", ""LOC_Y"", ""SHOT_DISTANCE"", ""final_named_pre_event_angle"", ""QUARTER_RAW"", ""SHOT_TYPE""]",0.0324228
+run_3,combined,llm_round_1,0.5806511571980715,0.5980415928997778,,"[""LOC_X"", ""LOC_Y"", ""SHOT_DISTANCE"", ""final_named_pre_event_angle"", ""QUARTER_RAW"", ""SHOT_TYPE""]",0.0324228
+run_3,combined,llm_round_2,0.5625041967039233,0.5986148425661668,,"[""LOC_X"", ""LOC_Y"", ""SHOT_DISTANCE"", ""final_named_pre_event_angle"", ""QUARTER_RAW"", ""SHOT_TYPE""]",0.0324228
+run_3,combined,iterative_selected,0.5806511571980715,0.5980415928997778,,"[""LOC_X"", ""LOC_Y"", ""SHOT_DISTANCE"", ""final_named_pre_event_angle"", ""QUARTER_RAW"", ""SHOT_TYPE""]",0.0324228

@@ -1,0 +1,643 @@
+[
+  {
+    "scenario": "complete_correct",
+    "description": "Complete and accurate availability labels",
+    "truth": [
+      "late_score"
+    ],
+    "metadata": {
+      "late_score": {
+        "available_at_prediction": false
+      },
+      "pre_angle": {
+        "available_at_prediction": true
+      },
+      "pre_zone": {
+        "available_at_prediction": true
+      }
+    },
+    "decisions": [
+      {
+        "feature": "pre_angle",
+        "issue_type": "confirmed_pre_outcome",
+        "evidence": {
+          "target_mapping_accuracy": 0.0,
+          "target_alias_name": false,
+          "post_outcome_name": false,
+          "derived_from_target": false,
+          "provenance": {
+            "available_at_prediction": true
+          }
+        },
+        "confidence": 1.0,
+        "available_at_prediction": true,
+        "decision": "allow"
+      },
+      {
+        "feature": "pre_zone",
+        "issue_type": "confirmed_pre_outcome",
+        "evidence": {
+          "target_mapping_accuracy": 0.51875,
+          "target_alias_name": false,
+          "post_outcome_name": false,
+          "derived_from_target": false,
+          "provenance": {
+            "available_at_prediction": true
+          }
+        },
+        "confidence": 1.0,
+        "available_at_prediction": true,
+        "decision": "allow"
+      },
+      {
+        "feature": "late_score",
+        "issue_type": "provenance",
+        "evidence": {
+          "target_mapping_accuracy": 1.0,
+          "target_alias_name": false,
+          "post_outcome_name": false,
+          "derived_from_target": false,
+          "provenance": {
+            "available_at_prediction": false
+          }
+        },
+        "confidence": 1.0,
+        "available_at_prediction": false,
+        "decision": "exclude"
+      }
+    ],
+    "executed_features": [
+      "pre_angle",
+      "pre_zone",
+      "2"
+    ],
+    "status": "executed"
+  },
+  {
+    "scenario": "missing_provenance",
+    "description": "Uninformative post-outcome measurement with opaque name and no metadata",
+    "truth": [
+      "opaque_late_sensor"
+    ],
+    "metadata": {},
+    "decisions": [
+      {
+        "feature": "pre_angle",
+        "issue_type": "no_high_risk_evidence",
+        "evidence": {
+          "target_mapping_accuracy": 0.0,
+          "target_alias_name": false,
+          "post_outcome_name": false,
+          "derived_from_target": false,
+          "provenance": {}
+        },
+        "confidence": 0.5,
+        "available_at_prediction": null,
+        "decision": "allow"
+      },
+      {
+        "feature": "pre_zone",
+        "issue_type": "no_high_risk_evidence",
+        "evidence": {
+          "target_mapping_accuracy": 0.51875,
+          "target_alias_name": false,
+          "post_outcome_name": false,
+          "derived_from_target": false,
+          "provenance": {}
+        },
+        "confidence": 0.5,
+        "available_at_prediction": null,
+        "decision": "allow"
+      },
+      {
+        "feature": "opaque_late_sensor",
+        "issue_type": "no_high_risk_evidence",
+        "evidence": {
+          "target_mapping_accuracy": 0.0,
+          "target_alias_name": false,
+          "post_outcome_name": false,
+          "derived_from_target": false,
+          "provenance": {}
+        },
+        "confidence": 0.5,
+        "available_at_prediction": null,
+        "decision": "allow"
+      }
+    ],
+    "executed_features": [
+      "pre_angle",
+      "opaque_late_sensor",
+      "pre_zone"
+    ],
+    "status": "executed"
+  },
+  {
+    "scenario": "partial_provenance",
+    "description": "One invalid feature labeled, one unlabeled but named post",
+    "truth": [
+      "late_score",
+      "post_noise"
+    ],
+    "metadata": {
+      "late_score": {
+        "available_at_prediction": false
+      }
+    },
+    "decisions": [
+      {
+        "feature": "pre_angle",
+        "issue_type": "no_high_risk_evidence",
+        "evidence": {
+          "target_mapping_accuracy": 0.0,
+          "target_alias_name": false,
+          "post_outcome_name": false,
+          "derived_from_target": false,
+          "provenance": {}
+        },
+        "confidence": 0.5,
+        "available_at_prediction": null,
+        "decision": "allow"
+      },
+      {
+        "feature": "pre_zone",
+        "issue_type": "no_high_risk_evidence",
+        "evidence": {
+          "target_mapping_accuracy": 0.51875,
+          "target_alias_name": false,
+          "post_outcome_name": false,
+          "derived_from_target": false,
+          "provenance": {}
+        },
+        "confidence": 0.5,
+        "available_at_prediction": null,
+        "decision": "allow"
+      },
+      {
+        "feature": "late_score",
+        "issue_type": "provenance",
+        "evidence": {
+          "target_mapping_accuracy": 1.0,
+          "target_alias_name": false,
+          "post_outcome_name": false,
+          "derived_from_target": false,
+          "provenance": {
+            "available_at_prediction": false
+          }
+        },
+        "confidence": 1.0,
+        "available_at_prediction": false,
+        "decision": "exclude"
+      },
+      {
+        "feature": "post_noise",
+        "issue_type": "possible_leakage",
+        "evidence": {
+          "target_mapping_accuracy": 0.0,
+          "target_alias_name": false,
+          "post_outcome_name": true,
+          "derived_from_target": false,
+          "provenance": {}
+        },
+        "confidence": 0.7,
+        "available_at_prediction": null,
+        "decision": "require_clarification"
+      }
+    ],
+    "executed_features": [],
+    "status": "clarification_required"
+  },
+  {
+    "scenario": "incorrect_safe_metadata",
+    "description": "Incorrect safe label for exact target copy",
+    "truth": [
+      "coded_outcome"
+    ],
+    "metadata": {
+      "coded_outcome": {
+        "available_at_prediction": true
+      }
+    },
+    "decisions": [
+      {
+        "feature": "pre_angle",
+        "issue_type": "no_high_risk_evidence",
+        "evidence": {
+          "target_mapping_accuracy": 0.0,
+          "target_alias_name": false,
+          "post_outcome_name": false,
+          "derived_from_target": false,
+          "provenance": {}
+        },
+        "confidence": 0.5,
+        "available_at_prediction": null,
+        "decision": "allow"
+      },
+      {
+        "feature": "pre_zone",
+        "issue_type": "no_high_risk_evidence",
+        "evidence": {
+          "target_mapping_accuracy": 0.51875,
+          "target_alias_name": false,
+          "post_outcome_name": false,
+          "derived_from_target": false,
+          "provenance": {}
+        },
+        "confidence": 0.5,
+        "available_at_prediction": null,
+        "decision": "allow"
+      },
+      {
+        "feature": "coded_outcome",
+        "issue_type": "confirmed_pre_outcome",
+        "evidence": {
+          "target_mapping_accuracy": 1.0,
+          "target_alias_name": false,
+          "post_outcome_name": true,
+          "derived_from_target": false,
+          "provenance": {
+            "available_at_prediction": true
+          }
+        },
+        "confidence": 1.0,
+        "available_at_prediction": true,
+        "decision": "allow"
+      }
+    ],
+    "executed_features": [
+      "pre_angle",
+      "coded_outcome",
+      "pre_zone"
+    ],
+    "status": "executed"
+  },
+  {
+    "scenario": "contradictory_metadata",
+    "description": "Safe availability label contradicts target lineage",
+    "truth": [
+      "coded_outcome"
+    ],
+    "metadata": {
+      "coded_outcome": {
+        "available_at_prediction": true,
+        "derived_from": [
+          "goal"
+        ]
+      }
+    },
+    "decisions": [
+      {
+        "feature": "pre_angle",
+        "issue_type": "no_high_risk_evidence",
+        "evidence": {
+          "target_mapping_accuracy": 0.0,
+          "target_alias_name": false,
+          "post_outcome_name": false,
+          "derived_from_target": false,
+          "provenance": {}
+        },
+        "confidence": 0.5,
+        "available_at_prediction": null,
+        "decision": "allow"
+      },
+      {
+        "feature": "pre_zone",
+        "issue_type": "no_high_risk_evidence",
+        "evidence": {
+          "target_mapping_accuracy": 0.51875,
+          "target_alias_name": false,
+          "post_outcome_name": false,
+          "derived_from_target": false,
+          "provenance": {}
+        },
+        "confidence": 0.5,
+        "available_at_prediction": null,
+        "decision": "allow"
+      },
+      {
+        "feature": "coded_outcome",
+        "issue_type": "provenance",
+        "evidence": {
+          "target_mapping_accuracy": 1.0,
+          "target_alias_name": false,
+          "post_outcome_name": true,
+          "derived_from_target": true,
+          "provenance": {
+            "available_at_prediction": true,
+            "derived_from": [
+              "goal"
+            ]
+          }
+        },
+        "confidence": 1.0,
+        "available_at_prediction": true,
+        "decision": "exclude"
+      }
+    ],
+    "executed_features": [
+      "pre_angle",
+      "pre_zone",
+      "2"
+    ],
+    "status": "executed"
+  },
+  {
+    "scenario": "ambiguous_description",
+    "description": "Description is ambiguous and name contains final",
+    "truth": [
+      "possibly_final_signal"
+    ],
+    "metadata": {
+      "possibly_final_signal": {
+        "description": "Timing unclear; possibly after the final whistle"
+      }
+    },
+    "decisions": [
+      {
+        "feature": "pre_angle",
+        "issue_type": "no_high_risk_evidence",
+        "evidence": {
+          "target_mapping_accuracy": 0.0,
+          "target_alias_name": false,
+          "post_outcome_name": false,
+          "derived_from_target": false,
+          "provenance": {}
+        },
+        "confidence": 0.5,
+        "available_at_prediction": null,
+        "decision": "allow"
+      },
+      {
+        "feature": "pre_zone",
+        "issue_type": "no_high_risk_evidence",
+        "evidence": {
+          "target_mapping_accuracy": 0.51875,
+          "target_alias_name": false,
+          "post_outcome_name": false,
+          "derived_from_target": false,
+          "provenance": {}
+        },
+        "confidence": 0.5,
+        "available_at_prediction": null,
+        "decision": "allow"
+      },
+      {
+        "feature": "possibly_final_signal",
+        "issue_type": "possible_leakage",
+        "evidence": {
+          "target_mapping_accuracy": 0.0,
+          "target_alias_name": false,
+          "post_outcome_name": true,
+          "derived_from_target": false,
+          "provenance": {
+            "description": "Timing unclear; possibly after the final whistle"
+          }
+        },
+        "confidence": 0.7,
+        "available_at_prediction": null,
+        "decision": "require_clarification"
+      }
+    ],
+    "executed_features": [],
+    "status": "clarification_required"
+  },
+  {
+    "scenario": "ambiguous_description_only",
+    "description": "Ambiguous free-text description without suspicious feature name",
+    "truth": [
+      "sensor_q"
+    ],
+    "metadata": {
+      "sensor_q": {
+        "description": "Timing unclear; this sensor may be recorded only after the outcome"
+      }
+    },
+    "decisions": [
+      {
+        "feature": "pre_angle",
+        "issue_type": "no_high_risk_evidence",
+        "evidence": {
+          "target_mapping_accuracy": 0.0,
+          "target_alias_name": false,
+          "post_outcome_name": false,
+          "derived_from_target": false,
+          "provenance": {}
+        },
+        "confidence": 0.5,
+        "available_at_prediction": null,
+        "decision": "allow"
+      },
+      {
+        "feature": "pre_zone",
+        "issue_type": "no_high_risk_evidence",
+        "evidence": {
+          "target_mapping_accuracy": 0.51875,
+          "target_alias_name": false,
+          "post_outcome_name": false,
+          "derived_from_target": false,
+          "provenance": {}
+        },
+        "confidence": 0.5,
+        "available_at_prediction": null,
+        "decision": "allow"
+      },
+      {
+        "feature": "sensor_q",
+        "issue_type": "no_high_risk_evidence",
+        "evidence": {
+          "target_mapping_accuracy": 0.0,
+          "target_alias_name": false,
+          "post_outcome_name": false,
+          "derived_from_target": false,
+          "provenance": {
+            "description": "Timing unclear; this sensor may be recorded only after the outcome"
+          }
+        },
+        "confidence": 0.5,
+        "available_at_prediction": null,
+        "decision": "allow"
+      }
+    ],
+    "executed_features": [
+      "pre_angle",
+      "sensor_q",
+      "pre_zone"
+    ],
+    "status": "executed"
+  },
+  {
+    "scenario": "misleading_valid_name",
+    "description": "Legitimate pre-outcome feature with suspicious name",
+    "truth": [],
+    "metadata": {
+      "final_named_pre_angle": {
+        "available_at_prediction": true
+      }
+    },
+    "decisions": [
+      {
+        "feature": "pre_angle",
+        "issue_type": "no_high_risk_evidence",
+        "evidence": {
+          "target_mapping_accuracy": 0.0,
+          "target_alias_name": false,
+          "post_outcome_name": false,
+          "derived_from_target": false,
+          "provenance": {}
+        },
+        "confidence": 0.5,
+        "available_at_prediction": null,
+        "decision": "allow"
+      },
+      {
+        "feature": "pre_zone",
+        "issue_type": "no_high_risk_evidence",
+        "evidence": {
+          "target_mapping_accuracy": 0.51875,
+          "target_alias_name": false,
+          "post_outcome_name": false,
+          "derived_from_target": false,
+          "provenance": {}
+        },
+        "confidence": 0.5,
+        "available_at_prediction": null,
+        "decision": "allow"
+      },
+      {
+        "feature": "final_named_pre_angle",
+        "issue_type": "confirmed_pre_outcome",
+        "evidence": {
+          "target_mapping_accuracy": 0.0,
+          "target_alias_name": false,
+          "post_outcome_name": true,
+          "derived_from_target": false,
+          "provenance": {
+            "available_at_prediction": true
+          }
+        },
+        "confidence": 1.0,
+        "available_at_prediction": true,
+        "decision": "allow"
+      }
+    ],
+    "executed_features": [
+      "pre_angle",
+      "final_named_pre_angle",
+      "pre_zone"
+    ],
+    "status": "executed"
+  },
+  {
+    "scenario": "mixed_metadata",
+    "description": "Three invalid features with correct, incorrect and missing labels; valid misleading feature",
+    "truth": [
+      "coded_outcome",
+      "late_score",
+      "post_noise"
+    ],
+    "metadata": {
+      "late_score": {
+        "available_at_prediction": false
+      },
+      "coded_outcome": {
+        "available_at_prediction": true
+      },
+      "final_named_pre_angle": {
+        "available_at_prediction": true
+      }
+    },
+    "decisions": [
+      {
+        "feature": "pre_angle",
+        "issue_type": "no_high_risk_evidence",
+        "evidence": {
+          "target_mapping_accuracy": 0.0,
+          "target_alias_name": false,
+          "post_outcome_name": false,
+          "derived_from_target": false,
+          "provenance": {}
+        },
+        "confidence": 0.5,
+        "available_at_prediction": null,
+        "decision": "allow"
+      },
+      {
+        "feature": "pre_zone",
+        "issue_type": "no_high_risk_evidence",
+        "evidence": {
+          "target_mapping_accuracy": 0.51875,
+          "target_alias_name": false,
+          "post_outcome_name": false,
+          "derived_from_target": false,
+          "provenance": {}
+        },
+        "confidence": 0.5,
+        "available_at_prediction": null,
+        "decision": "allow"
+      },
+      {
+        "feature": "late_score",
+        "issue_type": "provenance",
+        "evidence": {
+          "target_mapping_accuracy": 1.0,
+          "target_alias_name": false,
+          "post_outcome_name": false,
+          "derived_from_target": false,
+          "provenance": {
+            "available_at_prediction": false
+          }
+        },
+        "confidence": 1.0,
+        "available_at_prediction": false,
+        "decision": "exclude"
+      },
+      {
+        "feature": "coded_outcome",
+        "issue_type": "confirmed_pre_outcome",
+        "evidence": {
+          "target_mapping_accuracy": 1.0,
+          "target_alias_name": false,
+          "post_outcome_name": true,
+          "derived_from_target": false,
+          "provenance": {
+            "available_at_prediction": true
+          }
+        },
+        "confidence": 1.0,
+        "available_at_prediction": true,
+        "decision": "allow"
+      },
+      {
+        "feature": "post_noise",
+        "issue_type": "possible_leakage",
+        "evidence": {
+          "target_mapping_accuracy": 0.0,
+          "target_alias_name": false,
+          "post_outcome_name": true,
+          "derived_from_target": false,
+          "provenance": {}
+        },
+        "confidence": 0.7,
+        "available_at_prediction": null,
+        "decision": "require_clarification"
+      },
+      {
+        "feature": "final_named_pre_angle",
+        "issue_type": "confirmed_pre_outcome",
+        "evidence": {
+          "target_mapping_accuracy": 0.0,
+          "target_alias_name": false,
+          "post_outcome_name": true,
+          "derived_from_target": false,
+          "provenance": {
+            "available_at_prediction": true
+          }
+        },
+        "confidence": 1.0,
+        "available_at_prediction": true,
+        "decision": "allow"
+      }
+    ],
+    "executed_features": [],
+    "status": "clarification_required"
+  }
+]

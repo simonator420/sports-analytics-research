@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript and this research software/data release."
+title: "Agentic Analytics Framework for Sports Decision Support: Reproducibility Data"
+authors:
+  - family-names: Salaj
+    given-names: Šimon
+  - family-names: Li
+    given-names: Suhong
+version: 1.0.0
+date-released: 2026-12-07

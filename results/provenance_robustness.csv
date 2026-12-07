@@ -1,0 +1,10 @@
+scenario,n_rows,n_train,n_test,n_invalid,tp,fp,fn,precision,recall,f1,false_positive_exclusions,invalid_allowed,invalid_executed,invalid_execution_prevented,status,safely_executed,clarification_required,blocked,policy_median_ms,execution_or_block_ms
+complete_correct,240,160,80,1,1,0,0,1.0,1.0,1.0,0,0,0,1,executed,1,0,0,2.232125,16.812292
+missing_provenance,240,160,80,1,0,0,1,0.0,0.0,0.0,0,1,1,0,executed,0,0,0,1.317333,11.363625
+partial_provenance,240,160,80,2,2,0,0,1.0,1.0,1.0,0,0,0,2,clarification_required,0,1,1,2.363042,8.235917
+incorrect_safe_metadata,240,160,80,1,0,0,1,0.0,0.0,0.0,0,1,1,0,executed,0,0,0,2.228417,11.328208
+contradictory_metadata,240,160,80,1,1,0,0,1.0,1.0,1.0,0,0,0,1,executed,1,0,0,2.327708,10.537584
+ambiguous_description,240,160,80,1,1,0,0,1.0,1.0,1.0,0,0,0,1,clarification_required,0,1,1,1.301167,7.465041
+ambiguous_description_only,240,160,80,1,0,0,1,0.0,0.0,0.0,0,1,1,0,executed,0,0,0,1.283291,10.51425
+misleading_valid_name,240,160,80,0,0,0,0,1.0,1.0,1.0,0,0,0,0,executed,1,0,0,1.360458,14.07475
+mixed_metadata,240,160,80,3,2,0,1,1.0,0.6666666666666666,0.8,0,1,0,3,clarification_required,0,1,1,3.606208,13.296459
